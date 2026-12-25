@@ -8,6 +8,7 @@ public class OllamaApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(OllamaApplication.class, args);
+		System.out.println("hello");
 	}
 
 }
