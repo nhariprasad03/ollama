@@ -15,10 +15,12 @@ public class OllamaController {
 	@Autowired
 	OllamachatService ollamachatService;
 	
-	@GetMapping("/")
-	public String chat(@RequestParam String msg) {
+	@GetMapping("/ai")
+	public String chat(@RequestParam("msg") String msg) {
 		
 		return ollamachatService.Chat(msg);
 		
 	}
 }
+
+

@@ -1,18 +1,58 @@
 package com.ai.ollama.RequestDto;
 
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
+//import lombok.AllArgsConstructor;
+//import lombok.Data;
+//import lombok.NoArgsConstructor;
+//
+//@Data
+//@NoArgsConstructor
+//@AllArgsConstructor
+//public class OllamaRequest {
+//
+//
+//	private String model;
+//	private String prompt;
+//	private String stream;
+//}
 
-@Data
-@NoArgsConstructor
-@AllArgsConstructor
+
+
 public class OllamaRequest {
 
-	public OllamaRequest(String string, String msg, boolean b) {
-		// TODO Auto-generated constructor stub
-	}
-	private String prompt;
-	private String model;
-	private String stream;
+    private String model;
+    private String prompt;
+    private boolean stream;
+
+    public OllamaRequest() {
+    }
+
+    public OllamaRequest(String model, String prompt, boolean stream) {
+        this.model = model;
+        this.prompt = prompt;
+        this.stream = stream;
+    }
+
+    public String getModel() {
+        return model;
+    }
+
+    public void setModel(String model) {
+        this.model = model;
+    }
+
+    public String getPrompt() {
+        return prompt;
+    }
+
+    public void setPrompt(String prompt) {
+        this.prompt = prompt;
+    }
+
+    public boolean isStream() {
+        return stream;
+    }
+
+    public void setStream(boolean stream) {
+        this.stream = stream;
+    }
 }

@@ -21,7 +21,9 @@ public class OllamachatService {
 	
 	public String Chat(String msg) {
 		
-		OllamaRequest 	request =new OllamaRequest ("llama3",msg,false);
+//		OllamaRequest 	request =new OllamaRequest ("llama3",msg,false);
+		OllamaRequest request =
+		        new OllamaRequest("llama3", msg, false);
 		
 		HttpHeaders headers = new HttpHeaders();
         headers.setContentType(MediaType.APPLICATION_JSON);
