@@ -16,9 +16,9 @@ public class OllamaController {
 	OllamachatService ollamachatService;
 	
 	@GetMapping("/ai")
-	public String chat(@RequestParam("msg") String msg) {
+	public String chat(@RequestParam String message) {
 		
-		return ollamachatService.Chat(msg);
+		return ollamachatService.Chat(message);
 		
 	}
 }
